@@ -89,6 +89,18 @@ An AI-assisted workspace for prediction-market research, portfolio monitoring, s
 
 <sub>Built for research and strategy experimentation. Historical backtests and AI-generated analysis do not guarantee future trading results.</sub>
 
+### [Shortlisted — Job-Hunting Plugin for Your AI Agent](https://github.com/eslam-aboutaleb/shortlisted)
+
+A job-hunting plugin for the AI agent you already use. Connect it to Claude Code, Codex, or any MCP client, and your agent finds roles, screens and rates them against your CV, and prepares applications you control.
+
+- MCP tools for search, screening, fit rating, application preparation, and form answering.
+- Review-first workflow where nothing is submitted without you, plus an opt-in autopilot mode.
+- Deterministic verification of every application claim against your own CV before it can be used.
+- Web dashboard for your CV, targets, standing answers, job feeds, and per-application review.
+
+**Stack:** Python · FastAPI · React · TypeScript · MCP · PostgreSQL/pgvector · Redis · Celery · Playwright · Docker  
+[Explore the repository →](https://github.com/eslam-aboutaleb/shortlisted)
+
 ### [Insurance Claims RAG Assistant](https://github.com/eslam-aboutaleb/insurance-claims-rag-assistant)
 
 A full-stack assistant prototype for a fictional insurer, demonstrating how domain-grounded AI can work with validated business workflows.
